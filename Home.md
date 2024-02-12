@@ -1,0 +1,2 @@
+# This is under construction
+Welcome to the AGB wiki! This will contain information on how to install AGB for local purposes. Please do not attempt to add this to more servers then yours, as that is what the main bot is for.
